@@ -1,0 +1,191 @@
+.users-container {
+  background: white;
+  border-radius: 10px;
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+
+.users-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.users-table thead {
+  background-color: var(--secondary-color);
+  color: white;
+}
+
+.users-table th {
+  padding: 15px;
+  text-align: left;
+  font-weight: 600;
+}
+
+.users-table td {
+  padding: 15px;
+  border-bottom: 1px solid #ecf0f1;
+}
+
+.users-table tbody tr:hover {
+  background-color: #f9f9f9;
+}
+
+.role-badge {
+  display: inline-block;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.role-badge.admin {
+  background-color: #fdefd3;
+  color: #f39c12;
+}
+
+.role-badge.user {
+  background-color: #eafaf1;
+  color: #27ae60;
+}
+
+.user-count {
+  color: #7f8c8d;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.btn-view {
+  background-color: var(--primary-color);
+  color: white;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: var(--transition);
+}
+
+.btn-view:hover {
+  background-color: #2980b9;
+  transform: translateY(-2px);
+}
+
+.error-message {
+  background-color: #fadbd8;
+  color: #c0392b;
+  padding: 15px;
+  border-radius: 5px;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+.loading-message,
+.empty-message {
+  text-align: center;
+  color: #7f8c8d;
+  padding: 30px;
+  font-size: 16px;
+}
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  max-width: 600px;
+  max-height: 90vh;
+  overflow-y: auto;
+  width: 90%;
+}
+
+.modal-content h2 {
+  color: var(--secondary-color);
+  margin-bottom: 20px;
+}
+
+.user-details {
+  margin-bottom: 20px;
+}
+
+.user-details p {
+  margin-bottom: 12px;
+  color: #333;
+  line-height: 1.6;
+}
+
+.user-details strong {
+  color: var(--secondary-color);
+  font-weight: 600;
+}
+
+.modal-actions {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+}
+
+.btn-promote,
+.btn-demote,
+.btn-delete-user,
+.btn-close {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+  transition: var(--transition);
+}
+
+.btn-promote {
+  background-color: #f39c12;
+  color: white;
+}
+
+.btn-promote:hover {
+  background-color: #e67e22;
+  transform: translateY(-2px);
+}
+
+.btn-demote {
+  background-color: #9b59b6;
+  color: white;
+}
+
+.btn-demote:hover {
+  background-color: #8e44ad;
+  transform: translateY(-2px);
+}
+
+.btn-delete-user {
+  background-color: var(--danger-color);
+  color: white;
+}
+
+.btn-delete-user:hover {
+  background-color: #c0392b;
+  transform: translateY(-2px);
+}
+
+.btn-close {
+  background-color: #95a5a6;
+  color: white;
+}
+
+.btn-close:hover {
+  background-color: #7f8c8d;
+  transform: translateY(-2px);
+}
